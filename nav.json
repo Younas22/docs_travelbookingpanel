@@ -1,0 +1,69 @@
+[
+  {
+    "section": "Start",
+    "pages": [
+      "index",
+      "start/requirements",
+      "start/installation",
+      "start/license",
+      "start/first-steps",
+      "start/troubleshooting"
+    ]
+  },
+  {
+    "section": "Admin panel",
+    "pages": [
+      "admin/dashboard",
+      "admin/bookings",
+      "admin/reports",
+      "admin/suppliers",
+      "admin/webbeds",
+      "admin/featured-flights",
+      "admin/hotels",
+      "admin/rooms",
+      "admin/hotel-lists",
+      "admin/tours",
+      "admin/umrah",
+      "admin/visa",
+      "admin/customers",
+      "admin/agents",
+      "admin/agent-wallet",
+      "admin/support",
+      "admin/messages",
+      "admin/currencies",
+      "admin/pages",
+      "admin/blog",
+      "admin/newsletter",
+      "admin/languages",
+      "admin/settings-website",
+      "admin/settings-email",
+      "admin/settings-payment",
+      "admin/settings-theme",
+      "admin/profile"
+    ]
+  },
+  {
+    "section": "Agent panel",
+    "pages": [
+      "agent/register",
+      "agent/dashboard",
+      "agent/bookings",
+      "agent/wallet",
+      "agent/products",
+      "agent/support"
+    ]
+  },
+  {
+    "section": "Customer",
+    "pages": [
+      "customer/website",
+      "customer/flights",
+      "customer/hotels",
+      "customer/tours",
+      "customer/umrah",
+      "customer/visa",
+      "customer/account",
+      "customer/bookings"
+    ]
+  }
+]
