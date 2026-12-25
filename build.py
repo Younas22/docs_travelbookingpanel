@@ -77,12 +77,12 @@ def layout(cur, title, desc, main, toc='', canonical=None):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(t)}</title><meta name="description" content="{e(desc)}">{can}
 <meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{BASE}/img/dashboard.webp"><meta property="og:type" content="article">
-<link rel="icon" href="/favicon.png"><link rel="preload" href="/fonts/jakarta-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.png?v={ver}"><link rel="preload" href="/fonts/jakarta-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/docs.css?v={ver}"><script src="/docs.js?v={ver}" defer></script></head><body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="top"><div class="bar">
 <button type="button" class="menu" aria-label="Open the menu" aria-expanded="false" aria-controls="side">{icon("bars")}</button>
-<a class="brand" href="/"><img src="/logo.webp" alt="TravelBookingPanel" width="168" height="36"><span>Docs</span></a>
+<a class="brand" href="/"><img src="/logo.png?v={ver}" alt="TravelBookingPanel" width="177" height="42"><span>Docs</span></a>
 <button type="button" class="find" data-search>{icon("magnifying-glass")}<span>Search the docs</span><kbd>Ctrl K</kbd></button>
 <nav aria-label="Website"><a href="{MAIN}">Main site</a><a href="{MAIN}/pricing">Pricing</a><a class="btn" href="{MAIN}/demo">Live demo</a></nav>
 </div></header>
